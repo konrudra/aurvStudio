@@ -17,21 +17,42 @@ avoid trademark confusion. Licensed GPL-3.0-or-later (see `LICENSE`).
 
 > **Screenshots:** coming after the first real-Windows test — no mockups here. The black logo above is the shipped app icon.
 
+## ⬇️ Download
+
+**[Download AURVSTUDIO from the Releases page](https://github.com/konrudra/aurvStudio/releases/latest)**
+(all versions: [github.com/konrudra/aurvStudio/releases](https://github.com/konrudra/aurvStudio/releases))
+
+AURVSTUDIO is a **Windows desktop app**, so the downloads are **`.exe`
+files — there is no Android APK**. On the Releases page, download one of:
+
+- **`AURVSTUDIO-Setup.exe`** — installer (recommended). Per-user install,
+  no admin needed, adds Desktop + Start Menu shortcuts and an uninstaller.
+- **`AURVSTUDIO-Portable.zip`** — portable version: unzip anywhere and
+  double-click `AURVSTUDIO.exe`. Nothing is installed.
+- **`AURVSTUDIO.exe`** — just the app, runs on its own.
+
+The exe is unsigned, so Windows SmartScreen may warn: *More info → Run
+anyway*. Every push to `main` also builds the same files automatically —
+see the **Actions** tab (workflow **Build Windows**, artifact
+`AURVSTUDIO-Windows-x64`), and pushing a `v*` tag publishes a new Release
+with the downloads above.
+
 ## Get it running (Windows 10/11, 64-bit)
 
-Pick one:
+Pick one (files from the [Releases page](https://github.com/konrudra/aurvStudio/releases/latest),
+or from a local `./build.sh` build in `dist/`):
 
-- **Installer:** run `dist/AURVSTUDIO-Setup.exe`. It installs per-user
+- **Installer:** run `AURVSTUDIO-Setup.exe`. It installs per-user
   (no admin) to `%LOCALAPPDATA%\AURVSTUDIO`, adds Desktop + Start Menu
   shortcuts (`AURVSTUDIO.lnk`), and registers an uninstaller (Settings →
   Apps → AURVSTUDIO 3.0, or `Uninstall.exe` in the install folder).
   Silent install: `AURVSTUDIO-Setup.exe /S`; silent uninstall:
   `Uninstall.exe --uninstall /S`. It installs beside any AURVWave 2.0
   install and does not delete your projects.
-- **Portable:** unzip `dist/AURVSTUDIO-Portable.zip` anywhere and
+- **Portable:** unzip `AURVSTUDIO-Portable.zip` anywhere and
   double-click `AURVSTUDIO.exe`. Nothing is installed.
-- **Just the exe:** `dist/AURVSTUDIO.exe` runs on its own.
-- **Source:** `dist/AURVSTUDIO-Source.zip` has the full source
+- **Just the exe:** `AURVSTUDIO.exe` runs on its own.
+- **Source:** the GitHub source (Code → Download ZIP) has the full source
   (GPL-3.0-or-later).
 
 The exe is unsigned, so Windows SmartScreen may warn: *More info → Run
